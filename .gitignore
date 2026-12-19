@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Generated frontend build
+frontend/dist/
+
+# Local databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Deployment, editor and operating system files
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
