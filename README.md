@@ -299,6 +299,4 @@ Rural and last-mile healthcare fails in two quiet, related ways: **medicine that
 
 <div align="center">
 
-Built with ❤️ for Smart India Hackathon
-
 </div>
